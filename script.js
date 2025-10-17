@@ -57,10 +57,10 @@ document.addEventListener('DOMContentLoaded', function() {
             e.preventDefault();
             
             // Get form values
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value;
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
             
             // Simple validation
             if (name && email && subject && message) {
@@ -126,4 +126,5 @@ document.addEventListener('DOMContentLoaded', function() {
     animateOnScroll();
     
     // Check on scroll
-    window.addEventListener('scroll', animateOnScroll
+    window.addEventListener('scroll', animateOnScroll);
+});
